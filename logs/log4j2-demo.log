@@ -1,0 +1,504 @@
+2020-02-07 12:35:08.404  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Starting AuditApplication on DESKTOP-06ENJEM with PID 19780 (C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek\target\classes started by Rashein in C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek)
+2020-02-07 12:35:08.416  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : No active profile set, falling back to default profiles: default
+2020-02-07 12:35:08.482  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.d.r.ChangeableUrls                 : The Class-Path manifest attribute in C:\Users\Rashein\.m2\repository\org\glassfish\jaxb\jaxb-runtime\2.3.2\jaxb-runtime-2.3.2.jar referenced one or more files that do not exist: file:/C:/Users/Rashein/.m2/repository/org/glassfish/jaxb/jaxb-runtime/2.3.2/jakarta.xml.bind-api-2.3.2.jar,file:/C:/Users/Rashein/.m2/repository/org/glassfish/jaxb/jaxb-runtime/2.3.2/txw2-2.3.2.jar,file:/C:/Users/Rashein/.m2/repository/org/glassfish/jaxb/jaxb-runtime/2.3.2/istack-commons-runtime-3.0.8.jar,file:/C:/Users/Rashein/.m2/repository/org/glassfish/jaxb/jaxb-runtime/2.3.2/stax-ex-1.8.1.jar,file:/C:/Users/Rashein/.m2/repository/org/glassfish/jaxb/jaxb-runtime/2.3.2/FastInfoset-1.2.16.jar,file:/C:/Users/Rashein/.m2/repository/org/glassfish/jaxb/jaxb-runtime/2.3.2/jakarta.activation-api-1.2.1.jar
+2020-02-07 12:35:08.483  INFO DESKTOP-06ENJEM --- [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2020-02-07 12:35:08.483  INFO DESKTOP-06ENJEM --- [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2020-02-07 12:35:09.387  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:35:09.389  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:35:09.451  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 53ms. Found 4 repository interfaces.
+2020-02-07 12:35:09.817  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:35:09.818  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:35:09.833  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.FacilityRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:35:09.834  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.LoginRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:35:09.834  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningDetailsRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:35:09.835  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:35:09.835  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16ms. Found 0 repository interfaces.
+2020-02-07 12:35:10.252  INFO DESKTOP-06ENJEM --- [  restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2020-02-07 12:35:10.891  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2020-02-07 12:35:10.901  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Initializing ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:35:10.902  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2020-02-07 12:35:10.903  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.27]
+2020-02-07 12:35:11.004  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2020-02-07 12:35:11.004  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.w.c.ContextLoader                    : Root WebApplicationContext: initialization completed in 2520 ms
+2020-02-07 12:35:11.613  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.l.c.s.AbstractContextSource          : Property 'userDn' not set - anonymous context will be used for read-write operations
+2020-02-07 12:35:12.004  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2020-02-07 12:35:12.082  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.Version                              : HHH000412: Hibernate Core {5.4.8.Final}
+2020-02-07 12:35:12.227  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.a.c.Version                          : HCANN000001: Hibernate Commons Annotations {5.1.0.Final}
+2020-02-07 12:35:12.339  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2020-02-07 12:35:13.231  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2020-02-07 12:35:13.257  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.SQLServer2012Dialect
+2020-02-07 12:35:17.010  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2020-02-07 12:35:17.018  INFO DESKTOP-06ENJEM --- [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:35:17.081  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2020-02-07 12:35:18.276  WARN DESKTOP-06ENJEM --- [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2020-02-07 12:35:18.500  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.w.DefaultSecurityFilterChain       : Creating filter chain: any request, [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@27db31e6, org.springframework.security.web.context.SecurityContextPersistenceFilter@1e70cbef, org.springframework.security.web.header.HeaderWriterFilter@141faf1a, org.springframework.security.web.authentication.logout.LogoutFilter@5aff7d62, com.mobile.rupeekApi.security.JWTAuthorizationFilter@7271acc2, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@b14d9b0, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@689f8c76, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1462fc7c, org.springframework.security.web.session.SessionManagementFilter@3ba9022e, org.springframework.security.web.access.ExceptionTranslationFilter@7b4d2e6c, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@2bf62a08]
+2020-02-07 12:35:18.730  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.c.ThreadPoolTaskExecutor           : Initializing ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:35:18.998  WARN DESKTOP-06ENJEM --- [  restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates or check your Thymeleaf configuration)
+2020-02-07 12:35:19.462  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.a.e.w.EndpointLinksResolver        : Exposing 14 endpoint(s) beneath base path '/actuator'
+2020-02-07 12:35:19.550  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Starting ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:35:19.573  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2020-02-07 12:35:19.576  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Started AuditApplication in 11.721 seconds (JVM running for 13.542)
+2020-02-07 12:35:19.581  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Info log
+2020-02-07 12:35:19.581  WARN DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Hey, This is a warning!
+2020-02-07 12:35:19.581 ERROR DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Oops! We have an Error. OK
+2020-02-07 12:35:19.581 FATAL DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Damn! Fatal error. Please fix me.
+2020-02-07 12:38:03.167  INFO DESKTOP-06ENJEM --- [       Thread-6] o.s.s.c.ThreadPoolTaskExecutor           : Shutting down ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:38:03.170  INFO DESKTOP-06ENJEM --- [       Thread-6] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:38:03.178  INFO DESKTOP-06ENJEM --- [       Thread-6] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2020-02-07 12:38:03.185  INFO DESKTOP-06ENJEM --- [       Thread-6] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
+2020-02-07 12:38:04.222  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Starting AuditApplication on DESKTOP-06ENJEM with PID 19780 (C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek\target\classes started by Rashein in C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek)
+2020-02-07 12:38:04.223  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : No active profile set, falling back to default profiles: default
+2020-02-07 12:38:04.603  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:38:04.603  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:38:04.628  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 24ms. Found 4 repository interfaces.
+2020-02-07 12:38:04.776  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:38:04.776  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:38:04.787  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.FacilityRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:38:04.787  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.LoginRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:38:04.788  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningDetailsRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:38:04.788  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:38:04.788  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12ms. Found 0 repository interfaces.
+2020-02-07 12:38:04.927  INFO DESKTOP-06ENJEM --- [  restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2020-02-07 12:38:04.994  WARN DESKTOP-06ENJEM --- [  restartedMain] o.a.t.u.m.Registry                       : The MBean registry cannot be disabled because it has already been initialised
+2020-02-07 12:38:05.103  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2020-02-07 12:38:05.104  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Initializing ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:38:05.105  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2020-02-07 12:38:05.105  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.27]
+2020-02-07 12:38:05.147  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2020-02-07 12:38:05.147  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.w.c.ContextLoader                    : Root WebApplicationContext: initialization completed in 920 ms
+2020-02-07 12:38:05.254  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.l.c.s.AbstractContextSource          : Property 'userDn' not set - anonymous context will be used for read-write operations
+2020-02-07 12:38:05.331  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2020-02-07 12:38:05.337  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Starting...
+2020-02-07 12:38:05.587  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Start completed.
+2020-02-07 12:38:05.587  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.SQLServer2012Dialect
+2020-02-07 12:38:08.196  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2020-02-07 12:38:08.196  INFO DESKTOP-06ENJEM --- [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:38:08.209  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2020-02-07 12:38:08.399  WARN DESKTOP-06ENJEM --- [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2020-02-07 12:38:08.426  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.w.DefaultSecurityFilterChain       : Creating filter chain: any request, [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7f396a67, org.springframework.security.web.context.SecurityContextPersistenceFilter@548bcc22, org.springframework.security.web.header.HeaderWriterFilter@758242da, org.springframework.security.web.authentication.logout.LogoutFilter@5ce64379, com.mobile.rupeekApi.security.JWTAuthorizationFilter@3fa5c6eb, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@61cd41b8, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@63e4bc9, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@a2e4e9c, org.springframework.security.web.session.SessionManagementFilter@17c8f415, org.springframework.security.web.access.ExceptionTranslationFilter@15140cff, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@17ef3e91]
+2020-02-07 12:38:08.470  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.c.ThreadPoolTaskExecutor           : Initializing ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:38:08.548  WARN DESKTOP-06ENJEM --- [  restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates or check your Thymeleaf configuration)
+2020-02-07 12:38:08.692  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.a.e.w.EndpointLinksResolver        : Exposing 14 endpoint(s) beneath base path '/actuator'
+2020-02-07 12:38:08.725  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Starting ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:38:08.728  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2020-02-07 12:38:08.729  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Started AuditApplication in 4.586 seconds (JVM running for 182.696)
+2020-02-07 12:38:08.731  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Info log
+2020-02-07 12:38:08.731  WARN DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Hey, This is a warning!
+2020-02-07 12:38:08.731 ERROR DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Oops! We have an Error. OK
+2020-02-07 12:38:08.731 FATAL DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Damn! Fatal error. Please fix me.
+2020-02-07 12:38:08.733  INFO DESKTOP-06ENJEM --- [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2020-02-07 12:39:22.708  INFO DESKTOP-06ENJEM --- [      Thread-10] o.s.s.c.ThreadPoolTaskExecutor           : Shutting down ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:39:22.709  INFO DESKTOP-06ENJEM --- [      Thread-10] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:39:22.710  INFO DESKTOP-06ENJEM --- [      Thread-10] c.z.h.HikariDataSource                   : HikariPool-2 - Shutdown initiated...
+2020-02-07 12:39:22.714  INFO DESKTOP-06ENJEM --- [      Thread-10] c.z.h.HikariDataSource                   : HikariPool-2 - Shutdown completed.
+2020-02-07 12:39:23.283  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Starting AuditApplication on DESKTOP-06ENJEM with PID 19780 (C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek\target\classes started by Rashein in C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek)
+2020-02-07 12:39:23.284  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : No active profile set, falling back to default profiles: default
+2020-02-07 12:39:23.627  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:39:23.628  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:39:23.643  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 14ms. Found 4 repository interfaces.
+2020-02-07 12:39:23.767  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:39:23.767  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:39:23.777  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.FacilityRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:39:23.777  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.LoginRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:39:23.777  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningDetailsRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:39:23.778  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:39:23.778  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10ms. Found 0 repository interfaces.
+2020-02-07 12:39:23.868  INFO DESKTOP-06ENJEM --- [  restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2020-02-07 12:39:23.942  WARN DESKTOP-06ENJEM --- [  restartedMain] o.a.t.u.m.Registry                       : The MBean registry cannot be disabled because it has already been initialised
+2020-02-07 12:39:24.065  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2020-02-07 12:39:24.066  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Initializing ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:39:24.068  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2020-02-07 12:39:24.068  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.27]
+2020-02-07 12:39:24.091  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2020-02-07 12:39:24.091  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.w.c.ContextLoader                    : Root WebApplicationContext: initialization completed in 803 ms
+2020-02-07 12:39:24.194  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.l.c.s.AbstractContextSource          : Property 'userDn' not set - anonymous context will be used for read-write operations
+2020-02-07 12:39:24.275  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2020-02-07 12:39:24.281  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-3 - Starting...
+2020-02-07 12:39:24.578  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-3 - Start completed.
+2020-02-07 12:39:24.578  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.SQLServer2012Dialect
+2020-02-07 12:39:26.916  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2020-02-07 12:39:26.916  INFO DESKTOP-06ENJEM --- [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:39:26.930  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2020-02-07 12:39:27.161  WARN DESKTOP-06ENJEM --- [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2020-02-07 12:39:27.211  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.w.DefaultSecurityFilterChain       : Creating filter chain: any request, [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7b063534, org.springframework.security.web.context.SecurityContextPersistenceFilter@1a5ca24f, org.springframework.security.web.header.HeaderWriterFilter@4e3a7abb, org.springframework.security.web.authentication.logout.LogoutFilter@6f016c84, com.mobile.rupeekApi.security.JWTAuthorizationFilter@617d32b6, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@e6a3731, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@13186be5, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@16538151, org.springframework.security.web.session.SessionManagementFilter@742ef0b9, org.springframework.security.web.access.ExceptionTranslationFilter@5423c01, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@4b563b64]
+2020-02-07 12:39:27.267  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.c.ThreadPoolTaskExecutor           : Initializing ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:39:27.332  WARN DESKTOP-06ENJEM --- [  restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates or check your Thymeleaf configuration)
+2020-02-07 12:39:27.464  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.a.e.w.EndpointLinksResolver        : Exposing 14 endpoint(s) beneath base path '/actuator'
+2020-02-07 12:39:27.498  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Starting ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:39:27.502  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2020-02-07 12:39:27.502  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Started AuditApplication in 4.286 seconds (JVM running for 261.469)
+2020-02-07 12:39:27.504  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Info log
+2020-02-07 12:39:27.504  WARN DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Hey, This is a warning!
+2020-02-07 12:39:27.504 ERROR DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Oops! We have an Error. OK
+2020-02-07 12:39:27.504 FATAL DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Damn! Fatal error. Please fix me.
+2020-02-07 12:39:27.505  INFO DESKTOP-06ENJEM --- [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2020-02-07 12:40:56.631  INFO DESKTOP-06ENJEM --- [      Thread-15] o.s.s.c.ThreadPoolTaskExecutor           : Shutting down ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:40:56.633  INFO DESKTOP-06ENJEM --- [      Thread-15] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:40:56.637  INFO DESKTOP-06ENJEM --- [      Thread-15] c.z.h.HikariDataSource                   : HikariPool-3 - Shutdown initiated...
+2020-02-07 12:40:56.642  INFO DESKTOP-06ENJEM --- [      Thread-15] c.z.h.HikariDataSource                   : HikariPool-3 - Shutdown completed.
+2020-02-07 12:40:57.417  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Starting AuditApplication on DESKTOP-06ENJEM with PID 19780 (C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek\target\classes started by Rashein in C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek)
+2020-02-07 12:40:57.419  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : No active profile set, falling back to default profiles: default
+2020-02-07 12:40:57.831  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:40:57.832  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:40:57.850  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18ms. Found 4 repository interfaces.
+2020-02-07 12:40:58.008  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:40:58.008  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:40:58.018  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.FacilityRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:40:58.018  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.LoginRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:40:58.019  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningDetailsRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:40:58.019  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:40:58.020  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11ms. Found 0 repository interfaces.
+2020-02-07 12:40:58.137  INFO DESKTOP-06ENJEM --- [  restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2020-02-07 12:40:58.198  WARN DESKTOP-06ENJEM --- [  restartedMain] o.a.t.u.m.Registry                       : The MBean registry cannot be disabled because it has already been initialised
+2020-02-07 12:40:58.332  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2020-02-07 12:40:58.333  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Initializing ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:40:58.333  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2020-02-07 12:40:58.333  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.27]
+2020-02-07 12:40:58.359  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2020-02-07 12:40:58.360  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.w.c.ContextLoader                    : Root WebApplicationContext: initialization completed in 935 ms
+2020-02-07 12:40:58.480  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.l.c.s.AbstractContextSource          : Property 'userDn' not set - anonymous context will be used for read-write operations
+2020-02-07 12:40:58.574  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2020-02-07 12:40:58.579  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-4 - Starting...
+2020-02-07 12:40:58.804  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-4 - Start completed.
+2020-02-07 12:40:58.805  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.SQLServer2012Dialect
+2020-02-07 12:41:01.107  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2020-02-07 12:41:01.107  INFO DESKTOP-06ENJEM --- [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:41:01.127  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2020-02-07 12:41:01.377  WARN DESKTOP-06ENJEM --- [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2020-02-07 12:41:01.412  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.w.DefaultSecurityFilterChain       : Creating filter chain: any request, [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1a6636e9, org.springframework.security.web.context.SecurityContextPersistenceFilter@49e8152, org.springframework.security.web.header.HeaderWriterFilter@24987d8e, org.springframework.security.web.authentication.logout.LogoutFilter@adde9b0, com.mobile.rupeekApi.security.JWTAuthorizationFilter@61825143, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@6c41bb70, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@b52df7b, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@50d0fc05, org.springframework.security.web.session.SessionManagementFilter@64a2b702, org.springframework.security.web.access.ExceptionTranslationFilter@1f5efd2c, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@7b404493]
+2020-02-07 12:41:01.463  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.c.ThreadPoolTaskExecutor           : Initializing ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:41:01.538  WARN DESKTOP-06ENJEM --- [  restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates or check your Thymeleaf configuration)
+2020-02-07 12:41:01.737  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.a.e.w.EndpointLinksResolver        : Exposing 14 endpoint(s) beneath base path '/actuator'
+2020-02-07 12:41:01.778  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Starting ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:41:01.781  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2020-02-07 12:41:01.784  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Started AuditApplication in 4.445 seconds (JVM running for 355.75)
+2020-02-07 12:41:01.786  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Info log
+2020-02-07 12:41:01.786  WARN DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Hey, This is a warning!
+2020-02-07 12:41:01.786 ERROR DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Oops! We have an Error. OK
+2020-02-07 12:41:01.786 FATAL DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Damn! Fatal error. Please fix me.
+2020-02-07 12:41:01.787  INFO DESKTOP-06ENJEM --- [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2020-02-07 12:41:07.167  INFO DESKTOP-06ENJEM --- [      Thread-20] o.s.s.c.ThreadPoolTaskExecutor           : Shutting down ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:41:07.168  INFO DESKTOP-06ENJEM --- [      Thread-20] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:41:07.169  INFO DESKTOP-06ENJEM --- [      Thread-20] c.z.h.HikariDataSource                   : HikariPool-4 - Shutdown initiated...
+2020-02-07 12:41:07.172  INFO DESKTOP-06ENJEM --- [      Thread-20] c.z.h.HikariDataSource                   : HikariPool-4 - Shutdown completed.
+2020-02-07 12:41:08.018  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Starting AuditApplication on DESKTOP-06ENJEM with PID 19780 (C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek\target\classes started by Rashein in C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek)
+2020-02-07 12:41:08.019  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : No active profile set, falling back to default profiles: default
+2020-02-07 12:41:08.415  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:41:08.415  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:41:08.432  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16ms. Found 4 repository interfaces.
+2020-02-07 12:41:08.589  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:41:08.589  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:41:08.604  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.FacilityRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:41:08.604  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.LoginRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:41:08.605  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningDetailsRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:41:08.605  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:41:08.605  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 15ms. Found 0 repository interfaces.
+2020-02-07 12:41:08.714  INFO DESKTOP-06ENJEM --- [  restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2020-02-07 12:41:08.769  WARN DESKTOP-06ENJEM --- [  restartedMain] o.a.t.u.m.Registry                       : The MBean registry cannot be disabled because it has already been initialised
+2020-02-07 12:41:08.882  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2020-02-07 12:41:08.883  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Initializing ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:41:08.883  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2020-02-07 12:41:08.883  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.27]
+2020-02-07 12:41:08.904  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2020-02-07 12:41:08.904  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.w.c.ContextLoader                    : Root WebApplicationContext: initialization completed in 882 ms
+2020-02-07 12:41:09.042  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.l.c.s.AbstractContextSource          : Property 'userDn' not set - anonymous context will be used for read-write operations
+2020-02-07 12:41:09.187  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2020-02-07 12:41:09.195  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-5 - Starting...
+2020-02-07 12:41:09.364  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-5 - Start completed.
+2020-02-07 12:41:09.364  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.SQLServer2012Dialect
+2020-02-07 12:41:11.941  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2020-02-07 12:41:11.942  INFO DESKTOP-06ENJEM --- [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:41:11.960  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2020-02-07 12:41:12.181  WARN DESKTOP-06ENJEM --- [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2020-02-07 12:41:12.218  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.w.DefaultSecurityFilterChain       : Creating filter chain: any request, [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7c07e524, org.springframework.security.web.context.SecurityContextPersistenceFilter@7cd055e4, org.springframework.security.web.header.HeaderWriterFilter@7d2e75c0, org.springframework.security.web.authentication.logout.LogoutFilter@2d590087, com.mobile.rupeekApi.security.JWTAuthorizationFilter@52904524, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4627d310, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@48293e61, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@5af32f35, org.springframework.security.web.session.SessionManagementFilter@38846dd4, org.springframework.security.web.access.ExceptionTranslationFilter@5eec843a, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@420b70]
+2020-02-07 12:41:12.275  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.c.ThreadPoolTaskExecutor           : Initializing ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:41:12.345  WARN DESKTOP-06ENJEM --- [  restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates or check your Thymeleaf configuration)
+2020-02-07 12:41:12.506  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.a.e.w.EndpointLinksResolver        : Exposing 14 endpoint(s) beneath base path '/actuator'
+2020-02-07 12:41:12.543  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Starting ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:41:12.546  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2020-02-07 12:41:12.547  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Started AuditApplication in 4.605 seconds (JVM running for 366.513)
+2020-02-07 12:41:12.548  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Info log
+2020-02-07 12:41:12.548  WARN DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Hey, This is a warning!
+2020-02-07 12:41:12.548 ERROR DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Oops! We have an Error. OK
+2020-02-07 12:41:12.548 FATAL DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Damn! Fatal error. Please fix me.
+2020-02-07 12:41:12.553  INFO DESKTOP-06ENJEM --- [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation delta:
+
+
+==========================
+CONDITION EVALUATION DELTA
+==========================
+
+
+Positive matches:
+-----------------
+
+   MailHealthContributorAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.mail.javamail.JavaMailSenderImpl' (OnClassCondition)
+      - @ConditionalOnEnabledHealthIndicator management.health.defaults.enabled is considered true (OnEnabledHealthIndicatorCondition)
+      - @ConditionalOnBean (types: org.springframework.mail.javamail.JavaMailSenderImpl; SearchStrategy: all) found bean 'mailSender' (OnBeanCondition)
+
+   MailHealthContributorAutoConfiguration#mailHealthContributor matched:
+      - @ConditionalOnBean (names: mailHealthIndicator,mailHealthContributor; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   MailSenderAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'javax.mail.internet.MimeMessage', 'javax.activation.MimeType', 'org.springframework.mail.MailSender' (OnClassCondition)
+      - AnyNestedCondition 1 matched 1 did not; NestedCondition on MailSenderAutoConfiguration.MailSenderCondition.JndiNameProperty @ConditionalOnProperty (spring.mail.jndi-name) did not find property 'jndi-name'; NestedCondition on MailSenderAutoConfiguration.MailSenderCondition.HostProperty @ConditionalOnProperty (spring.mail.host) matched (MailSenderAutoConfiguration.MailSenderCondition)
+      - @ConditionalOnBean (types: org.springframework.mail.MailSender; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   MailSenderPropertiesConfiguration matched:
+      - @ConditionalOnProperty (spring.mail.host) matched (OnPropertyCondition)
+
+   MailSenderPropertiesConfiguration#mailSender matched:
+      - @ConditionalOnBean (types: org.springframework.mail.javamail.JavaMailSender; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+
+Negative matches:
+-----------------
+
+   MailSenderJndiConfiguration:
+      Did not match:
+         - @ConditionalOnProperty (spring.mail.jndi-name) did not find property 'jndi-name' (OnPropertyCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'javax.mail.Session' (OnClassCondition)
+
+
+Exclusions:
+-----------
+
+    None
+
+
+Unconditional classes:
+----------------------
+
+    None
+
+
+
+2020-02-07 12:41:32.071  INFO DESKTOP-06ENJEM --- [      Thread-25] o.s.s.c.ThreadPoolTaskExecutor           : Shutting down ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:41:32.072  INFO DESKTOP-06ENJEM --- [      Thread-25] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:41:32.073  INFO DESKTOP-06ENJEM --- [      Thread-25] c.z.h.HikariDataSource                   : HikariPool-5 - Shutdown initiated...
+2020-02-07 12:41:32.076  INFO DESKTOP-06ENJEM --- [      Thread-25] c.z.h.HikariDataSource                   : HikariPool-5 - Shutdown completed.
+2020-02-07 12:41:32.903  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Starting AuditApplication on DESKTOP-06ENJEM with PID 19780 (C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek\target\classes started by Rashein in C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek)
+2020-02-07 12:41:32.904  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : No active profile set, falling back to default profiles: default
+2020-02-07 12:41:33.295  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:41:33.295  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:41:33.316  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 20ms. Found 4 repository interfaces.
+2020-02-07 12:41:33.461  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:41:33.461  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:41:33.473  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.FacilityRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:41:33.474  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.LoginRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:41:33.474  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningDetailsRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:41:33.474  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:41:33.474  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13ms. Found 0 repository interfaces.
+2020-02-07 12:41:33.630  INFO DESKTOP-06ENJEM --- [  restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2020-02-07 12:41:33.694  WARN DESKTOP-06ENJEM --- [  restartedMain] o.a.t.u.m.Registry                       : The MBean registry cannot be disabled because it has already been initialised
+2020-02-07 12:41:33.816  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2020-02-07 12:41:33.818  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Initializing ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:41:33.818  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2020-02-07 12:41:33.818  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.27]
+2020-02-07 12:41:33.841  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2020-02-07 12:41:33.841  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.w.c.ContextLoader                    : Root WebApplicationContext: initialization completed in 932 ms
+2020-02-07 12:41:33.970  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.l.c.s.AbstractContextSource          : Property 'userDn' not set - anonymous context will be used for read-write operations
+2020-02-07 12:41:34.062  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2020-02-07 12:41:34.071  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-6 - Starting...
+2020-02-07 12:41:35.143  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-6 - Start completed.
+2020-02-07 12:41:35.143  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.SQLServer2012Dialect
+2020-02-07 12:41:37.592  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2020-02-07 12:41:37.592  INFO DESKTOP-06ENJEM --- [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:41:37.616  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2020-02-07 12:41:37.834  WARN DESKTOP-06ENJEM --- [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2020-02-07 12:41:37.868  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.w.DefaultSecurityFilterChain       : Creating filter chain: any request, [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4ff45008, org.springframework.security.web.context.SecurityContextPersistenceFilter@269d3287, org.springframework.security.web.header.HeaderWriterFilter@67125168, org.springframework.security.web.authentication.logout.LogoutFilter@148d910e, com.mobile.rupeekApi.security.JWTAuthorizationFilter@24d50b9a, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3daef75b, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@48426897, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@58bb9146, org.springframework.security.web.session.SessionManagementFilter@41ca4a07, org.springframework.security.web.access.ExceptionTranslationFilter@1635966, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@39a7b70f]
+2020-02-07 12:41:37.919  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.c.ThreadPoolTaskExecutor           : Initializing ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:41:38.000  WARN DESKTOP-06ENJEM --- [  restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates or check your Thymeleaf configuration)
+2020-02-07 12:41:38.159  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.a.e.w.EndpointLinksResolver        : Exposing 14 endpoint(s) beneath base path '/actuator'
+2020-02-07 12:41:38.198  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Starting ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:41:38.201  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2020-02-07 12:41:38.202  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Started AuditApplication in 5.38 seconds (JVM running for 392.168)
+2020-02-07 12:41:38.203  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Info log
+2020-02-07 12:41:38.203  WARN DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Hey, This is a warning!
+2020-02-07 12:41:38.203 ERROR DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Oops! We have an Error. OK
+2020-02-07 12:41:38.203 FATAL DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Damn! Fatal error. Please fix me.
+2020-02-07 12:41:38.205  INFO DESKTOP-06ENJEM --- [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2020-02-07 12:43:50.604  INFO DESKTOP-06ENJEM --- [      Thread-30] o.s.s.c.ThreadPoolTaskExecutor           : Shutting down ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:43:50.605  INFO DESKTOP-06ENJEM --- [      Thread-30] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:43:50.606  INFO DESKTOP-06ENJEM --- [      Thread-30] c.z.h.HikariDataSource                   : HikariPool-6 - Shutdown initiated...
+2020-02-07 12:43:50.611  INFO DESKTOP-06ENJEM --- [      Thread-30] c.z.h.HikariDataSource                   : HikariPool-6 - Shutdown completed.
+2020-02-07 12:43:51.348  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Starting AuditApplication on DESKTOP-06ENJEM with PID 19780 (C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek\target\classes started by Rashein in C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek)
+2020-02-07 12:43:51.349  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : No active profile set, falling back to default profiles: default
+2020-02-07 12:43:51.683  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:43:51.683  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:43:51.697  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13ms. Found 4 repository interfaces.
+2020-02-07 12:43:51.816  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:43:51.816  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:43:51.826  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.FacilityRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:43:51.826  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.LoginRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:43:51.827  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningDetailsRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:43:51.827  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:43:51.827  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10ms. Found 0 repository interfaces.
+2020-02-07 12:43:51.914  INFO DESKTOP-06ENJEM --- [  restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2020-02-07 12:43:51.959  WARN DESKTOP-06ENJEM --- [  restartedMain] o.a.t.u.m.Registry                       : The MBean registry cannot be disabled because it has already been initialised
+2020-02-07 12:43:52.059  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2020-02-07 12:43:52.060  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Initializing ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:43:52.060  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2020-02-07 12:43:52.060  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.27]
+2020-02-07 12:43:52.079  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2020-02-07 12:43:52.079  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.w.c.ContextLoader                    : Root WebApplicationContext: initialization completed in 726 ms
+2020-02-07 12:43:52.186  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.l.c.s.AbstractContextSource          : Property 'userDn' not set - anonymous context will be used for read-write operations
+2020-02-07 12:43:52.266  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2020-02-07 12:43:52.271  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-7 - Starting...
+2020-02-07 12:43:52.536  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-7 - Start completed.
+2020-02-07 12:43:52.536  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.SQLServer2012Dialect
+2020-02-07 12:43:55.040  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2020-02-07 12:43:55.040  INFO DESKTOP-06ENJEM --- [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:43:55.053  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2020-02-07 12:43:55.226  WARN DESKTOP-06ENJEM --- [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2020-02-07 12:43:55.252  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.w.DefaultSecurityFilterChain       : Creating filter chain: any request, [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@cc97900, org.springframework.security.web.context.SecurityContextPersistenceFilter@2b8f8a4b, org.springframework.security.web.header.HeaderWriterFilter@19d81ff6, org.springframework.security.web.authentication.logout.LogoutFilter@203d094c, com.mobile.rupeekApi.security.JWTAuthorizationFilter@7743fb23, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@72424713, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2b3cd102, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3cf52446, org.springframework.security.web.session.SessionManagementFilter@17c973dd, org.springframework.security.web.access.ExceptionTranslationFilter@42b374f5, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@77c646ed]
+2020-02-07 12:43:55.291  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.c.ThreadPoolTaskExecutor           : Initializing ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:43:55.354  WARN DESKTOP-06ENJEM --- [  restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates or check your Thymeleaf configuration)
+2020-02-07 12:43:55.474  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.a.e.w.EndpointLinksResolver        : Exposing 14 endpoint(s) beneath base path '/actuator'
+2020-02-07 12:43:55.505  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Starting ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:43:55.508  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2020-02-07 12:43:55.508  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Started AuditApplication in 4.227 seconds (JVM running for 529.475)
+2020-02-07 12:43:55.510  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Info log
+2020-02-07 12:43:55.510  WARN DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Hey, This is a warning!
+2020-02-07 12:43:55.510 ERROR DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Oops! We have an Error. OK
+2020-02-07 12:43:55.510 FATAL DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Damn! Fatal error. Please fix me.
+2020-02-07 12:43:55.511  INFO DESKTOP-06ENJEM --- [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2020-02-07 12:44:12.012  INFO DESKTOP-06ENJEM --- [      Thread-35] o.s.s.c.ThreadPoolTaskExecutor           : Shutting down ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:44:12.013  INFO DESKTOP-06ENJEM --- [      Thread-35] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:44:12.014  INFO DESKTOP-06ENJEM --- [      Thread-35] c.z.h.HikariDataSource                   : HikariPool-7 - Shutdown initiated...
+2020-02-07 12:44:12.018  INFO DESKTOP-06ENJEM --- [      Thread-35] c.z.h.HikariDataSource                   : HikariPool-7 - Shutdown completed.
+2020-02-07 12:44:12.729  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Starting AuditApplication on DESKTOP-06ENJEM with PID 19780 (C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek\target\classes started by Rashein in C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek)
+2020-02-07 12:44:12.730  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : No active profile set, falling back to default profiles: default
+2020-02-07 12:44:13.073  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:44:13.073  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:44:13.090  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 17ms. Found 4 repository interfaces.
+2020-02-07 12:44:13.217  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:44:13.217  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:44:13.227  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.FacilityRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:44:13.227  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.LoginRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:44:13.227  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningDetailsRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:44:13.227  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:44:13.227  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9ms. Found 0 repository interfaces.
+2020-02-07 12:44:13.314  INFO DESKTOP-06ENJEM --- [  restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2020-02-07 12:44:13.359  WARN DESKTOP-06ENJEM --- [  restartedMain] o.a.t.u.m.Registry                       : The MBean registry cannot be disabled because it has already been initialised
+2020-02-07 12:44:13.456  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2020-02-07 12:44:13.469  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Initializing ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:44:13.469  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2020-02-07 12:44:13.470  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.27]
+2020-02-07 12:44:13.491  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2020-02-07 12:44:13.491  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.w.c.ContextLoader                    : Root WebApplicationContext: initialization completed in 758 ms
+2020-02-07 12:44:13.591  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.l.c.s.AbstractContextSource          : Property 'userDn' not set - anonymous context will be used for read-write operations
+2020-02-07 12:44:13.679  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2020-02-07 12:44:13.684  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-8 - Starting...
+2020-02-07 12:44:13.838  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-8 - Start completed.
+2020-02-07 12:44:13.838  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.SQLServer2012Dialect
+2020-02-07 12:44:15.774  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2020-02-07 12:44:15.774  INFO DESKTOP-06ENJEM --- [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:44:15.787  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2020-02-07 12:44:15.957  WARN DESKTOP-06ENJEM --- [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2020-02-07 12:44:15.984  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.w.DefaultSecurityFilterChain       : Creating filter chain: any request, [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2be0f92e, org.springframework.security.web.context.SecurityContextPersistenceFilter@1950143c, org.springframework.security.web.header.HeaderWriterFilter@6b69b758, org.springframework.security.web.authentication.logout.LogoutFilter@77a1e921, com.mobile.rupeekApi.security.JWTAuthorizationFilter@dde3c1, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@41d759b1, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@67a2f5a4, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@539b35e8, org.springframework.security.web.session.SessionManagementFilter@3cb6aa8a, org.springframework.security.web.access.ExceptionTranslationFilter@49d231a6, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@2866eee9]
+2020-02-07 12:44:16.020  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.c.ThreadPoolTaskExecutor           : Initializing ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:44:16.071  WARN DESKTOP-06ENJEM --- [  restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates or check your Thymeleaf configuration)
+2020-02-07 12:44:16.202  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.a.e.w.EndpointLinksResolver        : Exposing 14 endpoint(s) beneath base path '/actuator'
+2020-02-07 12:44:16.239  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Starting ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:44:16.241  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2020-02-07 12:44:16.242  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Started AuditApplication in 3.577 seconds (JVM running for 550.208)
+2020-02-07 12:44:16.243  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Info log
+2020-02-07 12:44:16.243  WARN DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Hey, This is a warning!
+2020-02-07 12:44:16.244 ERROR DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Oops! We have an Error. OK
+2020-02-07 12:44:16.244 FATAL DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Damn! Fatal error. Please fix me.
+2020-02-07 12:44:16.245  INFO DESKTOP-06ENJEM --- [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2020-02-07 12:44:40.806  INFO DESKTOP-06ENJEM --- [      Thread-40] o.s.s.c.ThreadPoolTaskExecutor           : Shutting down ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:44:40.809  INFO DESKTOP-06ENJEM --- [      Thread-40] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:44:40.810  INFO DESKTOP-06ENJEM --- [      Thread-40] c.z.h.HikariDataSource                   : HikariPool-8 - Shutdown initiated...
+2020-02-07 12:44:40.813  INFO DESKTOP-06ENJEM --- [      Thread-40] c.z.h.HikariDataSource                   : HikariPool-8 - Shutdown completed.
+2020-02-07 12:44:41.652  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Starting AuditApplication on DESKTOP-06ENJEM with PID 19780 (C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek\target\classes started by Rashein in C:\Users\Rashein\Desktop\eclipse-workspace\mrupeek)
+2020-02-07 12:44:41.653  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : No active profile set, falling back to default profiles: default
+2020-02-07 12:44:41.985  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:44:41.985  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:44:41.998  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13ms. Found 4 repository interfaces.
+2020-02-07 12:44:42.112  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2020-02-07 12:44:42.112  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2020-02-07 12:44:42.122  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.FacilityRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:44:42.122  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.LoginRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:44:42.123  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningDetailsRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:44:42.123  INFO DESKTOP-06ENJEM --- [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data LDAP - Could not safely identify store assignment for repository candidate interface com.mobile.rupeekApi.repository.MobileScanningRepository. If you want this repository to be a LDAP repository, consider annotating your entities with one of these annotations: org.springframework.ldap.odm.annotations.Entry (preferred), or consider extending one of the following types with your repository: org.springframework.data.ldap.repository.LdapRepository.
+2020-02-07 12:44:42.123  INFO DESKTOP-06ENJEM --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10ms. Found 0 repository interfaces.
+2020-02-07 12:44:42.217  INFO DESKTOP-06ENJEM --- [  restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2020-02-07 12:44:42.275  WARN DESKTOP-06ENJEM --- [  restartedMain] o.a.t.u.m.Registry                       : The MBean registry cannot be disabled because it has already been initialised
+2020-02-07 12:44:42.374  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2020-02-07 12:44:42.375  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Initializing ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:44:42.375  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2020-02-07 12:44:42.375  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.27]
+2020-02-07 12:44:42.410  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2020-02-07 12:44:42.411  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.w.c.ContextLoader                    : Root WebApplicationContext: initialization completed in 753 ms
+2020-02-07 12:44:42.512  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.l.c.s.AbstractContextSource          : Property 'userDn' not set - anonymous context will be used for read-write operations
+2020-02-07 12:44:42.609  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2020-02-07 12:44:42.615  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-9 - Starting...
+2020-02-07 12:44:42.783  INFO DESKTOP-06ENJEM --- [  restartedMain] c.z.h.HikariDataSource                   : HikariPool-9 - Start completed.
+2020-02-07 12:44:42.783  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.SQLServer2012Dialect
+2020-02-07 12:44:45.875  INFO DESKTOP-06ENJEM --- [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2020-02-07 12:44:45.875  INFO DESKTOP-06ENJEM --- [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:44:45.892  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2020-02-07 12:44:46.099  WARN DESKTOP-06ENJEM --- [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2020-02-07 12:44:46.128  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.w.DefaultSecurityFilterChain       : Creating filter chain: any request, [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4dbeabfa, org.springframework.security.web.context.SecurityContextPersistenceFilter@f1e4644, org.springframework.security.web.header.HeaderWriterFilter@6ba5e1b8, org.springframework.security.web.authentication.logout.LogoutFilter@2e400ac, com.mobile.rupeekApi.security.JWTAuthorizationFilter@20622725, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3c0e9882, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@78e2069a, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@73baf310, org.springframework.security.web.session.SessionManagementFilter@1f331c72, org.springframework.security.web.access.ExceptionTranslationFilter@1e05a4c9, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@2d59a2b0]
+2020-02-07 12:44:46.172  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.s.c.ThreadPoolTaskExecutor           : Initializing ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:44:46.232  WARN DESKTOP-06ENJEM --- [  restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates or check your Thymeleaf configuration)
+2020-02-07 12:44:46.370  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.a.e.w.EndpointLinksResolver        : Exposing 14 endpoint(s) beneath base path '/actuator'
+2020-02-07 12:44:46.402  INFO DESKTOP-06ENJEM --- [  restartedMain] o.a.c.h.Http11NioProtocol                : Starting ProtocolHandler ["http-nio-8080"]
+2020-02-07 12:44:46.405  INFO DESKTOP-06ENJEM --- [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2020-02-07 12:44:46.405  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Started AuditApplication in 4.828 seconds (JVM running for 580.372)
+2020-02-07 12:44:46.407  INFO DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Info log
+2020-02-07 12:44:46.407  WARN DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Hey, This is a warning!
+2020-02-07 12:44:46.407 ERROR DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Oops! We have an Error. OK
+2020-02-07 12:44:46.407 FATAL DESKTOP-06ENJEM --- [  restartedMain] c.m.r.AuditApplication                   : Damn! Fatal error. Please fix me.
+2020-02-07 12:44:46.408  INFO DESKTOP-06ENJEM --- [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation delta:
+
+
+==========================
+CONDITION EVALUATION DELTA
+==========================
+
+
+Positive matches:
+-----------------
+
+    None
+
+
+Negative matches:
+-----------------
+
+   MailHealthContributorAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.mail.javamail.JavaMailSenderImpl; SearchStrategy: all) did not find any beans of type org.springframework.mail.javamail.JavaMailSenderImpl (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.mail.javamail.JavaMailSenderImpl' (OnClassCondition)
+         - @ConditionalOnEnabledHealthIndicator management.health.defaults.enabled is considered true (OnEnabledHealthIndicatorCondition)
+
+   MailSenderAutoConfiguration:
+      Did not match:
+         - AnyNestedCondition 0 matched 2 did not; NestedCondition on MailSenderAutoConfiguration.MailSenderCondition.JndiNameProperty @ConditionalOnProperty (spring.mail.jndi-name) did not find property 'jndi-name'; NestedCondition on MailSenderAutoConfiguration.MailSenderCondition.HostProperty @ConditionalOnProperty (spring.mail.host) did not find property 'host' (MailSenderAutoConfiguration.MailSenderCondition)
+      Matched:
+         - @ConditionalOnClass found required classes 'javax.mail.internet.MimeMessage', 'javax.activation.MimeType', 'org.springframework.mail.MailSender' (OnClassCondition)
+
+
+Exclusions:
+-----------
+
+    None
+
+
+Unconditional classes:
+----------------------
+
+    None
+
+
+
+2020-02-07 12:44:54.834  INFO DESKTOP-06ENJEM --- [      Thread-45] o.s.s.c.ThreadPoolTaskExecutor           : Shutting down ExecutorService 'applicationTaskExecutor'
+2020-02-07 12:44:54.835  INFO DESKTOP-06ENJEM --- [      Thread-45] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2020-02-07 12:44:54.836  INFO DESKTOP-06ENJEM --- [      Thread-45] c.z.h.HikariDataSource                   : HikariPool-9 - Shutdown initiated...
+2020-02-07 12:44:54.840  INFO DESKTOP-06ENJEM --- [      Thread-45] c.z.h.HikariDataSource                   : HikariPool-9 - Shutdown completed.
